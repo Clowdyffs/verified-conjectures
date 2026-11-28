@@ -33,3 +33,5 @@ Published the [Keating–Keleş proof](results/keating-keles-hessenberg/README.m
 [Noiseless skyline computation with output-sensitive coordinate comparisons](results/groz-mallmann-trenn-mathieu-verdugo-skyline/README.md) reached `ready`. Solve date 2026-11-28 UTC.
 
 [Read-once expressions minimize the number of plus operators](results/korenblit-levit-plus/README.md) reached `ready`. Solve date 2026-11-28 UTC.
+
+[Two different qubit rotations outlast every repeated rotation](results/lami-giovannetti-indices/README.md) reached `ready`. Solve date 2026-11-25 UTC.
