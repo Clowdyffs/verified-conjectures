@@ -31,3 +31,5 @@ Published the [Keating–Keleş proof](results/keating-keles-hessenberg/README.m
 [Six evaluations reverse the Reed–Solomon repair bandwidth comparison](results/dinh-nguyen-mohan-boztas-luong-dau-repair/README.md) reached `ready`. Solve date 2026-11-25 UTC.
 
 [Noiseless skyline computation with output-sensitive coordinate comparisons](results/groz-mallmann-trenn-mathieu-verdugo-skyline/README.md) reached `ready`. Solve date 2026-11-28 UTC.
+
+[Read-once expressions minimize the number of plus operators](results/korenblit-levit-plus/README.md) reached `ready`. Solve date 2026-11-28 UTC.

@@ -183,6 +183,29 @@
       "arxiv": null,
       "path": "results/groz-mallmann-trenn-mathieu-verdugo-skyline/",
       "verify": "results/groz-mallmann-trenn-mathieu-verdugo-skyline/verify.sh"
+    },
+    {
+      "slug": "korenblit-levit-plus",
+      "problem": "The two plus-operator questions of Korenblit and Levit (2014)",
+      "title": "Read-once expressions minimize the number of plus operators",
+      "statement": "IWOCA problem sheet dated 15 October 2014, page 2",
+      "source": "Mark Korenblit and Vadim E. Levit, On the Minimum Number of Plus Operators in Expressions of Series-Parallel Graphs and in Read-Once Functions, IWOCA problem sheet",
+      "posed": "2014",
+      "kind": "proof",
+      "status": "ready",
+      "verification": "lean-complete",
+      "lean": "KorenblitLevit.Expr.graph_minimum",
+      "lean_module": "Conjectures.KorenblitLevit",
+      "lean_tree": "2abdfaf49e36bf4c175b9cfdd3964c6b95b9b4e4",
+      "lean_root_blob": "06d4d50d90561e40c56f07b92661f73537b1a74a",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "solved": "2026-11-28",
+      "solved_commit": "ea51becf7a882123a46548ac8450332c0d34825c",
+      "novelty_checked": "2026-11-28",
+      "announced": null,
+      "arxiv": null,
+      "path": "results/korenblit-levit-plus/",
+      "verify": "results/korenblit-levit-plus/verify.sh"
     }
   ]
 }
