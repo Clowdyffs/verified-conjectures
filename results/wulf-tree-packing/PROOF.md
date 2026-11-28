@@ -1,0 +1,31 @@
+# The preemption gap
+
+Let T trees share the edge capacities w in a loopless connected graph. If T=0, zero slots are feasible. Otherwise write u(e)=min(w(e),T). Every edge occurs in at most u(e) trees. In the cycle matroid let r be rank and E the edge set. For any A⊆E, deleting A from one spanning tree leaves at most r(E∖A) edges, since these remaining edges are independent in E∖A. Each tree therefore uses at least r(E)−r(E∖A) edges of A. Counting incidences between A and the T trees gives
+
+    sum_{e in A} u(e) ≥ T [r(E)−r(E∖A)].
+
+By van den Heuvel and Thomassé, Corollary 2.2, assign each edge e a cyclic interval of u(e) consecutive integer slots on a T-cycle, such that the edges active at every slot span. The original graph may have bridges. Its cycle matroid is loopless, as required by the corollary. In its dual proof a coloop has u(e)=T because all T trees use it. Its dual loop thus has weight zero and may be deleted and reinserted. [Published theorem](https://doi.org/10.1016/j.jctb.2011.08.004)
+
+Put L=⌊T/2⌋+1 and keep cyclic slots 0 through L−1. Give every edge with w(e)≥L an ordinary interval of length w(e) starting at zero. A shorter edge whose arc does not wrap keeps its cyclic start s. A shorter edge which wraps has s+w(e)>T, hence s≥T−w(e)+1≥L, since w(e)≤⌊T/2⌋. Only its initial fragment meets the retained window. Start it at zero. In every case each formerly active edge in the window remains active. All L slots are connected. Their interiors give L units of connected time in the continuous-time convention. Boundary points have zero duration. Therefore the supremum ratio is at most two, and every positive finite ratio is strictly smaller. The journal model uses integer activation times in §2.1. Its Lemma 1 makes the connected slots consecutive. The displayed schedule itself gives the lower bound for arbitrary real activation times as well. [Lendl, Woeginger and Wulf](https://doi.org/10.1007/s00453-022-01026-7)
+
+## Kernel proof of the circular theorem
+
+Here is the argument implemented in `Orbit.lean`. It uses the push operation of van den Heuvel and Thomassé. In the independent-set form, each element has duration between zero and T, and every subset U has total duration at most T times its rank. A state assigns each element a start on the T-cycle. A positive-duration ground element may advance one step precisely when at its start it belongs to the matroid closure of the other active elements. Each push preserves or enlarges every slot's closure.
+
+Choose a state whose forward reachable set has minimum size. All states reachable from it can reach it again, so monotone closures are constant there. Call an element mobile if it can be pushed in this set. A mobile element visits every phase. Indeed, if phase v were missed, cyclic distance from the successor of v would never decrease and would strictly increase at a push of that element, contradicting return to the initial state. Thus every mobile element belongs to the closure of the active elements at every slot.
+
+At the start of a fixed, positive-duration element b, b is outside the closure of the other active elements. The closure after removing b stays constant throughout the orbit. To see this, consider the loss of another element e pushed at the same slot. Write X for the old active set without e or b. If e were spanned by X together with b but not by X alone, closure exchange would put b in the closure of X together with e, contrary to its being fixed. If the pushed element starts at a different slot, it stays active at the start of b whenever it was active there before. The other elements keep their starts. Monotonicity and return give equality. Since each mobile element visits this slot, all mobile elements are also in that closure after b is removed.
+
+Write U for the mobile set. At any slot x write B for the active fixed elements. For every subset R of U the rank of R together with B is rank(R) + |B|. Induct on B, removing an element b that started most recently in cyclic order. Every other interval in B was active at the start of b. The preceding closure argument makes b increase the rank by one even with all of U available. This proves the rank identity, including ties and full-period intervals.
+
+Now U together with B and the actual active set have the same closure. Applying the rank identity twice shows that the active mobile elements have rank exactly rank(U) at every slot. Their cardinality is therefore at least rank(U) in each slot. Its sum over slots equals the total duration of U, at most T times rank(U). Equality must hold everywhere. Adding B back shows the whole active set has cardinality equal to rank at every slot, hence is independent. The dual argument in `Dual.lean` gives the spanning version used above.
+
+## Extremal family
+
+Join one hub to all m vertices of a path, with m≥2. This fan has 2m−1 edges and m+1 vertices. Give every edge lifetime m. For each spoke, pack a tree made from that spoke and all rim edges. Pack an additional m−1 copies of the star comprising all spokes. Each edge occurs exactly m times. The total capacity is m(2m−1) and each tree has m edges, giving T=2m−1.
+
+A star active from zero attains N≥m. Distinct connected integer slots whose start times differ by at least m would support edge-disjoint spanning trees, as no one edge can be active in both slot interiors. Such trees need 2m edges and only 2m−1 exist. Even if connected times are separated and the starts real, any two connected times at distance strictly greater than m have disjoint active edge sets, hence the connected-time set has diameter at most m and measure at most m. Consequently N=m. Letting m grow gives T/N=2−1/m→2.
+
+For an even target T=2m−2 shorten one spoke by one unit. Drop the broom using that spoke from the original packing. The resulting 2m−2 trees respect all capacities. The total capacity has fallen by one, so fewer than 2m−1 trees can fit. The maximum lifetime and the total edge count are unchanged. A broom using a different spoke lasts m units, giving N=m. Taking m≥2 supplies all even positive T. The single-edge graph of lifetime one realizes T=N=1.
+
+No constructive polynomial-time bound in the bit length of the weights is deduced. In the GROW list the gap is Question 1 and algorithmic approximation is Question 2.

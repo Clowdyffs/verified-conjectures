@@ -41,3 +41,5 @@ Published the [Keating–Keleş proof](results/keating-keles-hessenberg/README.m
 [A counterexample to the proposed edge bound for total threshold colorability](results/pupyrev-threshold-density/README.md) reached `ready`. Solve date 2026-11-28 UTC.
 
 [A direct Ackermann induction for top-down path compression](results/tarjan-path-compression/README.md) reached `ready`. Solve date 2026-11-28 UTC.
+
+[The sharp preemption gap in spanning-tree packing](results/wulf-tree-packing/README.md) reached `ready`. Solve date 2026-11-28 UTC.

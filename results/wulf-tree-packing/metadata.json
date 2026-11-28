@@ -1,0 +1,20 @@
+{
+  "title": "The sharp preemption gap in spanning-tree packing",
+  "problem": "Question 2 of Wulf (IWOCA 2021)",
+  "statement": "Is the integrality gap unbounded?",
+  "source": "Lasse Wulf, Non-preemptive tree packing, 6 July 2021, p. 2",
+  "posed": "2021",
+  "kind": "proof",
+  "status": "ready",
+  "verification": "lean-complete",
+  "lean": "Wulf.bounded_gap",
+  "lean_module": "Conjectures.WulfTreePacking",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "solved": "2026-11-28",
+  "solved_commit": "c5ef3c83564f7c71d0a465104492300decf64e26",
+  "lean_tree": "68cf376765834ced39e8c4de348a96c9d1d12dd5",
+  "lean_root_blob": "f45940eef3911dc04b8df940a61716143e1cb18d",
+  "novelty_checked": "2026-11-28",
+  "announced": null,
+  "arxiv": null
+}

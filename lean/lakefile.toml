@@ -1,6 +1,6 @@
 name = "conjectures"
 version = "0.1.0"
-defaultTargets = ["Conjectures.AmarilliPapermanShuffle", "Conjectures.ArumugamLandmarks", "Conjectures.DinhRepair", "Conjectures.GrozSkyline", "Conjectures.KeatingKeles", "Conjectures.KeatingKelesTransitions", "Conjectures.KorenblitLevit", "Conjectures.LamiGiovannetti", "Conjectures.MestrePupyrev", "Conjectures.NearHadamard", "Conjectures.NearHadamardSharp", "Conjectures.PupyrevThreshold", "Conjectures.TarjanCompression"]
+defaultTargets = ["Conjectures.AmarilliPapermanShuffle", "Conjectures.ArumugamLandmarks", "Conjectures.DinhRepair", "Conjectures.GrozSkyline", "Conjectures.KeatingKeles", "Conjectures.KeatingKelesTransitions", "Conjectures.KorenblitLevit", "Conjectures.LamiGiovannetti", "Conjectures.MestrePupyrev", "Conjectures.NearHadamard", "Conjectures.NearHadamardSharp", "Conjectures.PupyrevThreshold", "Conjectures.TarjanCompression", "Conjectures.WulfTreePacking"]
 
 [[require]]
 name = "mathlib"
