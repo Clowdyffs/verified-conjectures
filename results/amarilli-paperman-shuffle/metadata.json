@@ -1,0 +1,20 @@
+{
+  "title": "A one-pass decision procedure for shuffling into pairs",
+  "problem": "The tractability conjecture of Amarilli and Paperman for paired binary shuffles",
+  "statement": "Companion page, Ad-hoc cases",
+  "source": "Amarilli and Paperman, Topological Sorting under Regular Constraints, companion page compiled 2026-07-23",
+  "posed": "2026",
+  "kind": "proof",
+  "status": "ready",
+  "verification": "lean-complete",
+  "lean": "PairShuffle.tractability",
+  "lean_module": "Conjectures.AmarilliPapermanShuffle",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "lean_tree": "4cfaaff5f70154b878a5af9673c7888fea466701",
+  "lean_root_blob": "e6d51377f88a5617e50f38d2d3e1afac7698f6be",
+  "solved": "2026-11-28",
+  "solved_commit": "37255f0cc5df7174abcbb882c924216982d4210f",
+  "novelty_checked": "2026-11-28",
+  "announced": null,
+  "arxiv": null
+}

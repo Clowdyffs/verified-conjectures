@@ -1,0 +1,35 @@
+# Audit, 2026-11-28 UTC
+
+**Source.** Amarilli and Paperman’s companion page under “Ad-hoc cases,” compiled July 23, 2026, explicitly conjectures polynomial time for the paired binary language. Their 2018 ICALP paper supplies the definitions of CSh and interleaving. The date of first online posting of this particular conjecture is undetermined. [Companion page](https://paperman.name/prob/dag_page/#ad-hoc-cases) · [Full paper](https://arxiv.org/abs/1707.04310)
+
+| Source feature | Lean correspondence in Statement.lean |
+|---|---|
+| Arbitrary disjoint chains, preserving their internal orders | `Run`: empty family of nonempty contents is impossible; completion requires all remaining chains empty. Each nonempty step removes legal heads. Permutation changes only the listing of chains. |
+| Alphabet and language | In `TapeMachine.lean`, false is a and true is b. `allowed` rejects only ba. Each step removes exactly two tokens; `Run.empty` accepts zero letters. |
+| Unrestricted number and size of input strings | `tokens` and `CounterCertificate`. List length and every word length are unbounded, including zero. |
+| Uniform polynomial-time procedure | `Action`, `enact` and `execute`. A single table on two three-element alphabets chooses from four constant actions. Numeric operations are fixed independently of the table. `execute` takes one step per encoded token. |
+| Resource guarantee | The remaining clauses of `CounterCertificate` bound the three registers on every stream, hence every prefix, and identify the encoded size. The final predicate uses parity and division by two. |
+
+The counter certificate gives the one-pass procedure. The explicit tape bound below establishes membership in PTIME. Lean uses no external assertion about language complexity. The paper’s additional construction of a witness interleaving is a written argument independently exercised by Python.
+
+## Priority and specialization
+
+Search dated 2026-11-28: the exact regular expression with “shuffle”, “Amarilli Paperman” and “tractable”; author pages; later constrained-shuffle, regular language interleaving and term-reordering literature; and GitHub solved-conjecture collections. We found no earlier resolution (search dated 2026-11-28). The posers already give the balanced case and suggest greedy processing of the dominant chain. We credit that strategy. The exact matching criterion and the finite-table proof complete it. [Original suggestion](https://paperman.name/prob/dag_page/#ad-hoc-cases)
+
+The full paper's Proposition 4.5 covers any word containing a sufficiently long monochromatic run, which includes odd-length words and therefore cannot describe this language. Proposition 4.6 treats the different language (aa+b)*. The bounded-width algorithm assumes a fixed upper bound on the number of paths. The group-language criterion does not apply: a forbidden aligned pair permanently rejects the word, producing a noninvertible action. Even a finite union of concatenations of marked letters and group languages over subalphabets cannot equal this language. Indeed, some single product must accept arbitrarily long (ab)^t. For large t one of its fixed number of factors spans a long contiguous alternating segment, so is a group factor over both letters. Insert a positive power of ba mapping to the identity of that finite group at an even offset within the factor. This preserves the product membership and introduces a forbidden aligned ba block. [ICALP full version](https://arxiv.org/abs/1707.04310)
+
+## Replay and fresh-context review
+
+A separate internal reviewer received the original question, proof draft and Lean source. They verified that the chain-slot semantics preserve internal order including duplicates, that the exchange argument and identifier construction are valid, and that the paper credits the posers. They flagged dependence on the number of empty chains. The entry, manuscript and code use m=N+k in the arbitrary list encoding. The linear-time bound is on a word RAM, with the binary-machine bound stated separately. The reviewer also checked the literature for a generalized prior result. This was internal review.
+
+The two exact programs check all multisets of 1–3 nonempty binary words of length at most four, all multisets of four such words of length at most three, the empty family and three cases with empty words. Python constructs a labeled schedule and verifies its letters and multiplicities. Node independently explores all possible next head selections and pair boundaries. Both obtain 4,220 successes in 7,839 cases. These examples exercise the implementation; the general decision theorem is proved by Lean. The replay also checks all four printed axiom sets and rebuilds the two proof modules and their umbrella from source.
+
+The private solve snapshot `5e19c7453ec4aa5cdddd174896ead20b97279131` passed the verifier in a fresh local clone, followed by `lake build +Conjectures.AmarilliPapermanShuffle` in the owning package with its pinned dependency cache. The environment checker replayed the umbrella. The three draft posts fit the weighted limit with URLs counted at 23. The manuscript rendered to two pages with resolved citations.
+
+A final source review checked all nine table entries, the complete set of four actions, the three prefix-bounded registers and the encoded token count. No review finding remains open. The private source archive rebuilt the two-page manuscript with identical extracted text.
+
+## Full-Lean complexity check, 2026-11-28 UTC
+
+The final declaration `PairShuffle.tractability` pairs the one-pass counter certificate with `PairShuffle.Tape.decides`. In `TapeMachine.lean`, finite control reads the current input token, end flags and the work cell under its head. A transition changes at most that work cell and moves each head by at most one. The two tape positions and tape contents are part of the mathematical description of a configuration. The transition control has no random-access operation. In `Statement.lean`, the bound is at most 6m+6 transitions and the accepted tuples are precisely `Run allowed`. The encoded length m includes every chain delimiter. The quantified initial state has both heads at the left end and a blank work tape.
+
+A fresh-context reviewer checked the updated theorem against the companion question, both algorithms, and the finite control and unit-move semantics. They identified a write that would erase a remote mark in an unreachable configuration. The final machine writes only under its current head on every configuration. The reviewer rechecked the replacement and the distinction between the two-pass tape machine and the one-pass counter procedure. A search for the exact expression, later citing papers and equivalent scheduling formulations found no earlier resolution (search dated 2026-11-28). The 2025 precedence-constrained scheduling paper requires predecessors to finish before the next job starts. An allowed adjacent pair from one chain can occupy one block here. [Scheduling comparison](https://doi.org/10.4230/LIPIcs.IPEC.2025.7)
