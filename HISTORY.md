@@ -25,3 +25,5 @@ Published the entry in the public repository https://github.com/Clowdyffs/verifi
 Published the [Keating–Keleş proof](results/keating-keles-hessenberg/README.md) on the public repository’s main branch at [commit 788ff29](https://github.com/Clowdyffs/verified-conjectures/commit/788ff29e4461e70a9a53a6f889a3f696d19b41b6), exported from development commit `81ff1ef298c9b91f660bb305a662af510a46b799`. A clean clone of the release commit passed the exact numerical checks and replayed all seven Lean modules in 30 seconds. The [GitHub structural check](https://github.com/Clowdyffs/verified-conjectures/actions/runs/45544283112) passed. Status is `ready` for the separate X announcement.
 
 [A one-pass decision procedure for shuffling into pairs](results/amarilli-paperman-shuffle/README.md) reached `ready`. Solve date 2026-11-28 UTC.
+
+[Distance-pattern distinguishing sets at every regular degree](results/arumugam-landmarks/README.md) reached `ready`. Solve date 2026-11-28 UTC.

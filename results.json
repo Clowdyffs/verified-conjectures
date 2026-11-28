@@ -114,6 +114,29 @@
       "arxiv": null,
       "path": "results/amarilli-paperman-shuffle/",
       "verify": "results/amarilli-paperman-shuffle/verify.sh"
+    },
+    {
+      "slug": "arumugam-landmarks",
+      "problem": "Problem 2 of Arumugam (IWOCA 2009, sheet updated 2011)",
+      "title": "Distance-pattern distinguishing sets at every regular degree",
+      "statement": "IWOCA problem sheet, Problem 2",
+      "source": "S. Arumugam, Distance pattern distinguishing sets in graphs, IWOCA problem sheet, updated 27 January 2011",
+      "posed": "2009",
+      "kind": "proof",
+      "status": "ready",
+      "verification": "lean-complete",
+      "lean": "Landmark.problem_two",
+      "lean_module": "Conjectures.ArumugamLandmarks",
+      "lean_tree": "7f72c239036543838320d0c6fd4bdf622f212bac",
+      "lean_root_blob": "2c1fadd9c01df098b38d0dd517a5f14bdda8a06b",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "solved": "2026-11-28",
+      "solved_commit": "568fa3e33f02abc0f55dbb4db5a6650abdae41df",
+      "novelty_checked": "2026-11-28",
+      "announced": null,
+      "arxiv": null,
+      "path": "results/arumugam-landmarks/",
+      "verify": "results/arumugam-landmarks/verify.sh"
     }
   ]
 }
