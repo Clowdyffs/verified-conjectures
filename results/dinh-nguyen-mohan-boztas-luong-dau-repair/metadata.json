@@ -1,0 +1,20 @@
+{
+  "title": "Six evaluations reverse the Reed–Solomon repair bandwidth comparison",
+  "problem": "Evaluation-list comparison of Dinh et al.",
+  "statement": "Unnumbered question above Proposition 1, §IV-B",
+  "source": "Dinh, Nguyen, Mohan, Boztas, Luong and Dau, Practical Considerations in Repairing Reed-Solomon Codes, ISIT 2022, arXiv:2205.11015v1, p. 3",
+  "posed": "2022",
+  "kind": "disproof",
+  "status": "ready",
+  "verification": "lean-complete",
+  "lean": "DinhRepair.conjecture_false",
+  "lean_module": "Conjectures.DinhRepair",
+  "lean_tree": "dfe19ee9062d4ba6a4f7961f03b078153bfc841b",
+  "lean_root_blob": "78fb75bc4e2ed79532599cf8f2d76d2890936a56",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "solved": "2026-11-25",
+  "solved_commit": "c398b8ae5928e259ba52c70a9c63bea6447670ad",
+  "novelty_checked": "2026-11-28",
+  "announced": null,
+  "arxiv": null
+}
