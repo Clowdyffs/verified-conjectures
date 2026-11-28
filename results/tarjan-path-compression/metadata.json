@@ -1,0 +1,20 @@
+{
+  "title": "A direct Ackermann induction for top-down path compression",
+  "problem": "Top-down analysis of path compression",
+  "statement": "Dagstuhl Seminar 25191, section 5.3",
+  "source": "Robert Endre Tarjan, Adaptive and Scalable Data Structures, Dagstuhl Reports 15(5), section 5.3",
+  "posed": "2025",
+  "kind": "proof",
+  "status": "ready",
+  "verification": "lean-complete",
+  "lean": "DirectCompression.resolution",
+  "lean_module": "Conjectures.TarjanCompression",
+  "lean_tree": "ef05baa989585988627683013673030c9cabf12a",
+  "lean_root_blob": "6180508821af6d0f7bdb418a2ae64e5e79a7145d",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "solved": "2026-11-28",
+  "solved_commit": "9cb39dbf983cfa3b05e49cfacd1dec14a4ee247f",
+  "novelty_checked": "2026-11-28",
+  "announced": null,
+  "arxiv": null
+}
