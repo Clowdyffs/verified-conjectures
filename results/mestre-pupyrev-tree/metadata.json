@@ -1,0 +1,20 @@
+{
+  "title": "A 31-vertex counterexample for minimum logarithmic arrangement",
+  "problem": "Complete binary tree optimality conjecture of Mestre and Pupyrev (2022)",
+  "statement": "Conjecture following Lemma 6, §2.3, p. 7:7",
+  "source": "J. Mestre and S. Pupyrev, Approximating the Minimum Logarithmic Arrangement Problem, ISAAC 2022, doi:10.4230/LIPIcs.ISAAC.2022.7",
+  "posed": "2022",
+  "kind": "disproof",
+  "status": "ready",
+  "verification": "lean-complete",
+  "lean": "MestrePupyrev.conjecture_false",
+  "lean_module": "Conjectures.MestrePupyrev",
+  "lean_tree": "32df105f885b907a8f2075a458c5dd15a63b8a40",
+  "lean_root_blob": "5c7dfb10c987152004dd5238dec7ceccd9eda0f3",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "solved": "2026-11-28",
+  "solved_commit": "e2044418d096f9d39179069946cc22083cb1fd4b",
+  "novelty_checked": "2026-11-28",
+  "announced": null,
+  "arxiv": null
+}

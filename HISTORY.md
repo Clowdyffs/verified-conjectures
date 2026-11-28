@@ -35,3 +35,5 @@ Published the [Keating–Keleş proof](results/keating-keles-hessenberg/README.m
 [Read-once expressions minimize the number of plus operators](results/korenblit-levit-plus/README.md) reached `ready`. Solve date 2026-11-28 UTC.
 
 [Two different qubit rotations outlast every repeated rotation](results/lami-giovannetti-indices/README.md) reached `ready`. Solve date 2026-11-25 UTC.
+
+[A 31-vertex counterexample for minimum logarithmic arrangement](results/mestre-pupyrev-tree/README.md) reached `ready`. Solve date 2026-11-28 UTC.
