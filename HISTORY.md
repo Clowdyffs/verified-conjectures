@@ -37,3 +37,5 @@ Published the [Keating–Keleş proof](results/keating-keles-hessenberg/README.m
 [Two different qubit rotations outlast every repeated rotation](results/lami-giovannetti-indices/README.md) reached `ready`. Solve date 2026-11-25 UTC.
 
 [A 31-vertex counterexample for minimum logarithmic arrangement](results/mestre-pupyrev-tree/README.md) reached `ready`. Solve date 2026-11-28 UTC.
+
+[A counterexample to the proposed edge bound for total threshold colorability](results/pupyrev-threshold-density/README.md) reached `ready`. Solve date 2026-11-28 UTC.

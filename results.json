@@ -252,6 +252,29 @@
       "arxiv": null,
       "path": "results/mestre-pupyrev-tree/",
       "verify": "results/mestre-pupyrev-tree/verify.sh"
+    },
+    {
+      "slug": "pupyrev-threshold-density",
+      "problem": "Pupyrev’s density question for total-threshold-colorable graphs",
+      "title": "A counterexample to the proposed edge bound for total threshold colorability",
+      "statement": "Threshold Coloring, first bullet, proposed upper bound",
+      "source": "Sergey Pupyrev, Open Problems, Threshold Coloring, revision 83be5e5 (2020)",
+      "posed": "2020",
+      "kind": "disproof",
+      "status": "ready",
+      "verification": "lean-complete",
+      "lean": "PupyrevThreshold.conjecture_false",
+      "lean_module": "Conjectures.PupyrevThreshold",
+      "lean_tree": "047c1a9f7caa4302cd1b8f7f3790dfa6faea0838",
+      "lean_root_blob": "bf2bc527ce77cc5f51e7a7ce7d9677ccffff5c6e",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "solved": "2026-11-28",
+      "solved_commit": "592f2a142269bc0defb42e2b275bce7ed58e0942",
+      "novelty_checked": "2026-11-28",
+      "announced": null,
+      "arxiv": null,
+      "path": "results/pupyrev-threshold-density/",
+      "verify": "results/pupyrev-threshold-density/verify.sh"
     }
   ]
 }
