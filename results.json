@@ -160,6 +160,29 @@
       "arxiv": null,
       "path": "results/arumugam-landmarks/",
       "verify": "results/arumugam-landmarks/verify.sh"
+    },
+    {
+      "slug": "groz-mallmann-trenn-mathieu-verdugo-skyline",
+      "problem": "Noiseless upper-bound question of Groz, Mallmann-Trenn, Mathieu and Verdugo",
+      "title": "Noiseless skyline computation with output-sensitive coordinate comparisons",
+      "statement": "Section 6, arXiv:1710.02058v2, p. 11",
+      "source": "Groz, Mallmann-Trenn, Mathieu and Verdugo, Skyline Computation with Noisy Comparisons, IWOCA 2020",
+      "posed": "2020",
+      "kind": "proof",
+      "status": "ready",
+      "verification": "lean-complete",
+      "lean": "SkylineAudit.noiseless_upper_bound",
+      "lean_module": "Conjectures.GrozSkyline",
+      "lean_tree": "6b05fb03cf198364e526ffe6d64f7a739dfb390c",
+      "lean_root_blob": "eefe88f71e2511ba378f5d82a01744651c312e44",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "solved": "2026-11-28",
+      "solved_commit": "506e4b18610d3881a6fe3955c1b151b60b908e80",
+      "novelty_checked": "2026-11-28",
+      "announced": null,
+      "arxiv": null,
+      "path": "results/groz-mallmann-trenn-mathieu-verdugo-skyline/",
+      "verify": "results/groz-mallmann-trenn-mathieu-verdugo-skyline/verify.sh"
     }
   ]
 }
