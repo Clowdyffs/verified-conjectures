@@ -1,0 +1,2 @@
+import Conjectures.AyyerLinussonRavichandranAlternate.AlternateDisproof
+import Conjectures.AyyerLinussonRavichandranAlternate.FigureFour
