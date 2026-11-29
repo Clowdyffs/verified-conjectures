@@ -43,3 +43,5 @@ Published the [Keating–Keleş proof](results/keating-keles-hessenberg/README.m
 [A direct Ackermann induction for top-down path compression](results/tarjan-path-compression/README.md) reached `ready`. Solve date 2026-11-28 UTC.
 
 [The sharp preemption gap in spanning-tree packing](results/wulf-tree-packing/README.md) reached `ready`. Solve date 2026-11-28 UTC.
+
+[Broadcasting on the two-dimensional regular grid](results/makur-mossel-polyanskiy-broadcasting/README.md) reached `ready`. Solve date 2026-11-29 UTC.

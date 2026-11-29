@@ -321,6 +321,29 @@
       "arxiv": null,
       "path": "results/wulf-tree-packing/",
       "verify": "results/wulf-tree-packing/verify.sh"
+    },
+    {
+      "slug": "makur-mossel-polyanskiy-broadcasting",
+      "problem": "Makur–Mossel–Polyanskiy two-dimensional grid broadcasting conjecture",
+      "title": "Broadcasting on the two-dimensional regular grid",
+      "statement": "All common two-input gates and all fixed unary boundary maps in two dimensions, including different maps at the two ends",
+      "source": "Makur, Mossel and Polyanskiy, IEEE Transactions on Information Theory 68(10), 6297–6334 (2022), arXiv:2010.01390v2 §§I-A, I-C, II-B",
+      "posed": "2018",
+      "kind": "proof",
+      "status": "ready",
+      "verification": "lean-complete",
+      "lean": "GridBroadcasting.conjecture_any_boundary",
+      "lean_module": "Conjectures.GridBroadcasting",
+      "lean_tree": "72c4f320e6a84da31fe0f68736b8046312deb220",
+      "lean_root_blob": "3b8bb95e126be313ba800dfdcd8281de7f40574c",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "solved": "2026-11-29",
+      "solved_commit": "656abcd90502e6a1d8ebaefae5f26d7d1ff8a629",
+      "novelty_checked": "2026-11-29",
+      "announced": null,
+      "arxiv": null,
+      "path": "results/makur-mossel-polyanskiy-broadcasting/",
+      "verify": "results/makur-mossel-polyanskiy-broadcasting/verify.sh"
     }
   ]
 }
