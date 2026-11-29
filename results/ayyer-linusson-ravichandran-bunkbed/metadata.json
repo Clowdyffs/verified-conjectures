@@ -1,0 +1,20 @@
+{
+  "title": "The bunkbed conjecture for the arboreal gas is false",
+  "problem": "The bunkbed conjecture for the arboreal gas",
+  "statement": "Conjecture 1.7, equation (3)",
+  "source": "Ayyer, Linusson and Ravichandran, The bunkbed problem and the random cluster model, arXiv:2509.18788v1 (2025)",
+  "posed": "2025",
+  "kind": "disproof",
+  "status": "ready",
+  "verification": "lean-complete",
+  "lean": "ArborealBunkbed.ordinary_false",
+  "lean_module": "Conjectures.AyyerLinussonRavichandran",
+  "lean_tree": "d7fc7a2bdb9b7db7cf62adad620cd7e093d94ff6",
+  "lean_root_blob": "392a11bd8cf5bc0d6e8307087e55b7d3376962d8",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "solved": "2026-11-29",
+  "solved_commit": "25e3c76b5fb7ba116b5ebfb602b235708b3c0996",
+  "novelty_checked": "2026-11-29",
+  "announced": null,
+  "arxiv": null
+}

@@ -47,3 +47,5 @@ Published the [Keating–Keleş proof](results/keating-keles-hessenberg/README.m
 [Broadcasting on the two-dimensional regular grid](results/makur-mossel-polyanskiy-broadcasting/README.md) reached `ready`. Solve date 2026-11-29 UTC.
 
 [The alternate bunkbed conjecture for the arboreal gas is false](results/ayyer-linusson-ravichandran-alternate/README.md) reached `ready`. Solve date 2026-11-29 UTC.
+
+[The bunkbed conjecture for the arboreal gas is false](results/ayyer-linusson-ravichandran-bunkbed/README.md) reached `ready`. Solve date 2026-11-29 UTC.
